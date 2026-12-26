@@ -2,6 +2,8 @@
 
 A forest fire warning system built as a freelance project. An ESP32-CAM photographs the area, a live AI API checks each photo for fire, and an alert goes to Telegram. A second ESP32 reports temperature, humidity and gas readings to the same chat.
 
+**[Watch the demo video](WhatsApp%20Video%202026-12-27%20at%202.32.17%20AM.mp4)**
+
 ~~~
 ESP32-CAM --photo--> AI vision API --fire?--> Telegram alert
 ESP32 + sensors --readings------------------> Telegram
